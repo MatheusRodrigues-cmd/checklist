@@ -1,0 +1,17 @@
+.btn-salvar-item {
+  border: none;
+  background-color: #877eed;
+  border-radius: 24px;
+  color: #ffffff;
+  padding: 12px 16px;
+  font-size: 16px;
+  line-height: 150%;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  width: 125px;
+}
+
+.btn-salvar-item:hover {
+   background-color: #544ACB; 
+}
