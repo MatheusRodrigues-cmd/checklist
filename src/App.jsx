@@ -32,12 +32,12 @@ function App() {
       <Container>
         <Header>
           <Heading>
-            <IconSchool /> Plano de estudos
+            <IconSchool /> Lista de Jogos
           </Heading>
         </Header>
         <ChecklistsWrapper>
           <TodoGroup 
-          heading='Para estudar'
+          heading='Jogando'
           items={todos.filter(t => !t.completed)} 
           />
           {todos.length == 0 && <EmptyState />}
